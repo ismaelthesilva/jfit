@@ -1,0 +1,130 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 9990145,
+    "appName": "jFit",
+    "appType": "app",
+    "version": {
+      "code": 10405,
+      "name": "1.4.5"
+    },
+    "icon": "icon.png",
+    "vender": "jFit",
+    "description": "jFit on your wrist: start a routine, log sets with the crown, rest with a ring. Pairs with your own jFit server."
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage",
+    "data:user.hd.heart_rate"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "debug": false,
+  "targets": {
+    "common": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-widget": {
+          "widgets": [
+            {
+              "path": "app-widget/index",
+              "icon": "icon.png",
+              "name": "jFit",
+              "runtime": {
+                "type": "js"
+              }
+            }
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 480
+        },
+        {
+          "st": "s",
+          "dw": 390
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "jFit"
+    },
+    "de-DE": {
+      "appName": "jFit"
+    },
+    "fr-FR": {
+      "appName": "jFit"
+    },
+    "es-ES": {
+      "appName": "jFit"
+    },
+    "it-IT": {
+      "appName": "jFit"
+    },
+    "pt-PT": {
+      "appName": "jFit"
+    },
+    "pt-BR": {
+      "appName": "jFit"
+    },
+    "pl-PL": {
+      "appName": "jFit"
+    },
+    "hu-HU": {
+      "appName": "jFit"
+    },
+    "tr-TR": {
+      "appName": "jFit"
+    },
+    "ru-RU": {
+      "appName": "jFit"
+    },
+    "uk-UA": {
+      "appName": "jFit"
+    },
+    "ar-EG": {
+      "appName": "jFit"
+    },
+    "hi-IN": {
+      "appName": "jFit"
+    },
+    "bn-BD": {
+      "appName": "jFit"
+    },
+    "th-TH": {
+      "appName": "jFit"
+    },
+    "ko-KR": {
+      "appName": "jFit"
+    },
+    "sv-SE": {
+      "appName": "jFit"
+    },
+    "zh-CN": {
+      "appName": "jFit"
+    },
+    "zh-TW": {
+      "appName": "jFit"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
